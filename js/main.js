@@ -1,4 +1,4 @@
-/* Concept Refinishing homepage preview: mobile menu, Coming Soon modal, before/after slider. No dependencies. */
+/* Concept Refinishing preview, shared by every page: mobile menu, Coming Soon modal, before/after slider. No dependencies. */
 (function () {
   'use strict';
 
@@ -20,7 +20,7 @@
   mnav.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { setNav(false); burger.focus(); }
   });
-  mnav.querySelectorAll('a[href="#top"]').forEach(function (a) {
+  mnav.querySelectorAll('a[href]').forEach(function (a) {
     a.addEventListener('click', function () { setNav(false); });
   });
   var wide = window.matchMedia('(min-width: 1101px)');
@@ -90,6 +90,7 @@
   var range = document.querySelector('.cmp-range');
   var before = document.querySelector('.cmp-before');
   var line = document.querySelector('.cmp-line');
+  if (!range || !before || !line) return;
   function update() {
     var v = Number(range.value);
     before.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)';

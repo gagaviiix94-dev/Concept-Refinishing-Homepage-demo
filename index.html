@@ -26,10 +26,10 @@
 <button class="navlink" type="button" data-page="Services">Services</button>
 <button class="navlink" type="button" data-page="Our Work">Our Work</button>
 <button class="navlink" type="button" data-page="Our Process">Our Process</button>
-<button class="navlink" type="button" data-page="Contact / Request an Estimate">Contact</button>
+<a class="navlink" href="contact/">Contact</a>
 </nav>
 <div class="hdr-cta">
-<button class="btn btn-primary" type="button" data-page="Contact / Request an Estimate">Request an Estimate</button>
+<a class="btn btn-primary" href="contact/#request-an-estimate">Request an Estimate</a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
 <svg class="ico ico-open" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
 <svg class="ico ico-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"></path></svg>
@@ -44,9 +44,9 @@
 <li><button class="mnav-link" type="button" data-page="Services">Services</button></li>
 <li><button class="mnav-link" type="button" data-page="Our Work">Our Work</button></li>
 <li><button class="mnav-link" type="button" data-page="Our Process">Our Process</button></li>
-<li><button class="mnav-link" type="button" data-page="Contact / Request an Estimate">Contact</button></li>
+<li><a class="mnav-link" href="contact/">Contact</a></li>
 </ul>
-<button class="btn btn-primary" type="button" data-page="Contact / Request an Estimate">Request an Estimate</button>
+<a class="btn btn-primary" href="contact/#request-an-estimate">Request an Estimate</a>
 </nav>
 </div>
 </header>
@@ -60,7 +60,7 @@
 <h1 class="h1 fade-2" id="hero-h"><span>Preserving the past.</span><em>Refining the future.</em></h1>
 <p class="lead">Expert furniture restoration, refinishing and reupholstery. Bringing renewed beauty to the pieces that matter most.</p>
 <div class="ctas">
-<button class="btn btn-primary" type="button" data-page="Contact / Request an Estimate">Request an Estimate</button>
+<a class="btn btn-primary" href="contact/#request-an-estimate">Request an Estimate</a>
 <button class="btn btn-secondary" type="button" data-page="Our Work">Explore Our Work</button>
 </div>
 </div>
@@ -85,6 +85,7 @@
 <div class="about-grid">
 <div class="about-img">
 <img src="images/home-about-restoration-workshop-detail.webp" alt="Hands polishing the carved arm of an antique wooden armchair" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy">
+<p class="disclosure">Illustrative photograph of furniture restoration craftsmanship.</p>
 </div>
 <div class="about-text">
 <p class="eyebrow">The Art of Restoration</p>
@@ -156,7 +157,7 @@
 <h2 class="h2" id="work-h">A second life, beautifully revealed.</h2>
 <p class="lead">Restoration is about more than changing how a piece looks. It's about revealing the beauty beneath years of wear while preserving the qualities that make it special.</p>
 </div>
-<figure class="compare" style="margin-left: auto; margin-right: auto; margin-bottom: 0">
+<figure class="compare" aria-describedby="work-disclosure" style="margin-left: auto; margin-right: auto; margin-bottom: 0">
 <div class="cmp">
 <div class="cmp-layer"><img src="images/home-transformations-after.webp" alt="After: the same sideboard refinished, with an even, rich walnut finish" draggable="false" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover"></div>
 <div class="cmp-layer cmp-before" style="clip-path: inset(0 50% 0 0)"><img src="images/home-transformations-before.webp" alt="Before: a worn, scratched walnut sideboard" draggable="false" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover"></div>
@@ -167,9 +168,9 @@
 </div>
 <figcaption class="cmp-cap">
 <span class="serif">Discover the difference thoughtful restoration can make.</span>
-<span class="caption">Illustrative imagery for website concept demonstration.</span>
 </figcaption>
 </figure>
+<div class="gal-block" aria-describedby="work-disclosure">
 <div class="gal">
 <button class="gal-item hoverable" type="button" data-page="Our Work">
 <div class="imgwrap"><img src="images/home-portfolio-antique-furniture.webp" alt="Antique chest of drawers with ball and claw feet" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
@@ -183,6 +184,8 @@
 <div class="imgwrap"><img src="images/home-portfolio-upholstered-furniture.webp" alt="Antique settee upholstered in olive velvet" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
 <span class="gal-row"><span class="gal-name">Upholstered Furniture</span><svg class="ico" width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></span>
 </button>
+</div>
+<p class="disclosure work-disclosure" id="work-disclosure">Illustrative imagery for website concept demonstration. Images do not represent actual Concept Refinishing projects.</p>
 </div>
 <div class="sec-cta"><button class="btn btn-secondary" type="button" data-page="Our Work">Explore Our Portfolio</button></div>
 </div>
@@ -214,6 +217,20 @@
 <h2 class="h2" id="rev-h">Trust is earned, piece by piece.</h2>
 <p class="rating"><span class="rating-num">5.0</span><span class="rating-of">out of 5</span></p>
 <p class="body">Customer reviews on Birdeye</p>
+</div>
+<div class="quotes">
+<figure class="quote">
+<span class="quote-mark" aria-hidden="true">&#8220;</span>
+<blockquote class="quote-text" cite="https://reviews.birdeye.com/concept-refinishing-166567476135303"><p>We would not entrust a refinishing or upholstering job to anyone else.</p></blockquote>
+<figcaption class="quote-by"><span class="quote-name">Silvia L.</span><span class="quote-src">Birdeye review</span></figcaption>
+</figure>
+<figure class="quote">
+<span class="quote-mark" aria-hidden="true">&#8220;</span>
+<blockquote class="quote-text" cite="https://reviews.birdeye.com/concept-refinishing-166567476135303"><p>Erlan is wonderful, extremely professional and a pleasure to work with. Highly recommend.</p></blockquote>
+<figcaption class="quote-by"><span class="quote-name">Sardis R.</span><span class="quote-src">Birdeye review</span></figcaption>
+</figure>
+</div>
+<div class="reviews-cta">
 <a class="btn btn-secondary" href="https://reviews.birdeye.com/concept-refinishing-166567476135303" target="_blank" rel="noopener noreferrer">Read Customer Reviews<span class="sr"> (opens in a new tab)</span></a>
 </div>
 </div>
@@ -225,7 +242,7 @@
 <p class="eyebrow">Let's Restore Something Beautiful</p>
 <h2 class="h2" id="final-h">Your furniture has another chapter.</h2>
 <p class="lead">Tell us about the piece you'd like to restore. We'd love to hear its story.</p>
-<button class="btn btn-ivory" type="button" data-page="Contact / Request an Estimate">Request an Estimate</button>
+<a class="btn btn-ivory" href="contact/#request-an-estimate">Request an Estimate</a>
 <p class="final-call">or call <a href="tel:+13057789436">(305) 778-9436</a></p>
 </div>
 </div>
@@ -249,7 +266,7 @@
 <li><button class="flink" type="button" data-page="Services">Services</button></li>
 <li><button class="flink" type="button" data-page="Our Work">Our Work</button></li>
 <li><button class="flink" type="button" data-page="Our Process">Our Process</button></li>
-<li><button class="flink" type="button" data-page="Contact / Request an Estimate">Contact</button></li>
+<li><a class="flink" href="contact/">Contact</a></li>
 </ul>
 </nav>
 <nav aria-labelledby="f-services">
@@ -267,15 +284,15 @@
 <ul class="ftr-list">
 <li><a class="flink" href="tel:+13057789436">(305) 778-9436</a></li>
 <li><a class="flink" href="https://www.google.com/maps/search/?api=1&amp;query=4560+SW+71st+Ave%2C+Miami%2C+FL+33155" target="_blank" rel="noopener noreferrer">Get Directions<span class="sr"> (opens in a new tab)</span></a></li>
-<li><button class="flink" type="button" data-page="Contact / Request an Estimate">Request an Estimate</button></li>
+<li><a class="flink" href="contact/#request-an-estimate">Request an Estimate</a></li>
 </ul>
 </div>
 </div>
 <div class="ftr-bar">
 <span>© Concept Refinishing. All rights reserved.</span>
-<button class="flink" type="button" data-page="Privacy Policy">Privacy Policy</button>
+<a class="flink" href="privacy-policy/">Privacy Policy</a>
 </div>
-<p class="demo">Unofficial website design concept. Created for demonstration purposes only. Not an official Concept Refinishing website.</p>
+<p class="demo">Unofficial website design concept. All photographs are AI-generated and used for illustrative purposes only. This is not an official Concept Refinishing website.</p>
 </div>
 </footer>
 
