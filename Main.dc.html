@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Concept Refinishing — Furniture Restoration | Website Preview</title>
+<meta name="description" content="An unofficial website design concept for Concept Refinishing, a furniture restoration and refinishing business in Miami, Florida.">
+<meta name="robots" content="noindex, nofollow">
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#F8F5EF}
+*,*::before,*::after{box-sizing:border-box}
+a{color:#5C4A3A}a:hover{color:#25231F}
+.cr{font-family:'Manrope',system-ui,sans-serif;color:#25231F;background:#F8F5EF;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1440px;margin:0 auto;padding:0 60px}
+.sec{padding:120px 0}
+.bg-ivory{background:#F8F5EF}.bg-linen{background:#EAE3D8}
+.h1,.h2,.h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.h1{font-weight:500;font-size:clamp(46px,calc(3.9vw + 32px),88px);line-height:1;letter-spacing:-.025em;margin:0}
+.h1 span{display:block;text-wrap:balance}
+.h1 em{display:block;font-style:italic;font-weight:400;text-wrap:balance}
+.h2{font-weight:500;font-size:clamp(38px,calc(2.2vw + 24px),56px);line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.h3{font-weight:600;font-size:clamp(28px,calc(.8vw + 22.5px),34px);line-height:1.15;margin:0}
+.eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.18em;line-height:1.5;color:#5C4A3A;margin:0 0 24px}
+.lead{font-size:18px;line-height:1.7;color:#625C53;margin:0}
+.body{font-size:16px;line-height:1.7;color:#625C53;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:2px;border:1px solid transparent;font-family:'Manrope',sans-serif;font-weight:600;font-size:14px;line-height:1.2;letter-spacing:.02em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color 250ms ease,color 250ms ease,border-color 250ms ease}
+.btn-primary{background:#5C4A3A;border-color:#5C4A3A;color:#F8F5EF}
+.btn-primary:hover{background:#25231F;border-color:#25231F;color:#F8F5EF}
+.btn-secondary{background:transparent;border-color:#5C4A3A;color:#5C4A3A}
+.btn-secondary:hover{background:#5C4A3A;color:#F8F5EF}
+.btn-ivory{background:#F8F5EF;border-color:#F8F5EF;color:#5C4A3A}
+.btn-ivory:hover{background:#EAE3D8;border-color:#EAE3D8;color:#25231F}
+.tlink{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;font-family:'Manrope',sans-serif;font-weight:600;font-size:14px;line-height:1.4;color:#5C4A3A;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#C9B8A3;transition:text-decoration-color 200ms ease}
+.tlink:hover{text-decoration-color:#5C4A3A;color:#5C4A3A}
+.tlink svg{transition:transform 200ms ease;flex:none}
+.tlink:hover svg{transform:translateX(4px)}
+.ico{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid #5C4A3A;outline-offset:3px}
+.on-dark :focus-visible{outline-color:#F8F5EF}
+.imgwrap{overflow:hidden;position:relative}
+.imgwrap>img{transition:transform 450ms ease}
+.hoverable:hover .imgwrap>img{transform:scale(1.035)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.hdr{position:sticky;top:0;z-index:30;background:#F8F5EF;border-bottom:1px solid #D8CFC2}
+.hdr-in{height:88px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.mark{display:inline-flex;flex-direction:column;align-items:flex-start;gap:5px;text-decoration:none;color:#25231F;font-family:'Cormorant Garamond',Georgia,serif;line-height:1}
+.mark:hover{color:#25231F}
+.mark-a{font-size:22px;font-weight:600;letter-spacing:.17em}
+.mark-b{font-size:12.5px;font-weight:500;letter-spacing:.34em}
+.nav{display:flex;align-items:center;gap:36px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font-family:'Manrope',sans-serif;font-size:14px;font-weight:500;color:#25231F;text-decoration:none;cursor:pointer;background-image:linear-gradient(#5C4A3A,#5C4A3A);background-size:0 1px;background-position:0 calc(100% - 10px);background-repeat:no-repeat;transition:background-size 250ms ease,color 250ms ease}
+.navlink:hover{color:#5C4A3A;background-size:100% 1px}
+.hdr-cta{display:flex;align-items:center;gap:12px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid #D8CFC2;border-radius:2px;background:transparent;color:#25231F;cursor:pointer}
+.mnav{border-top:1px solid #D8CFC2;background:#F8F5EF;padding:16px 0 32px}
+.mnav-list{list-style:none;margin:0;padding:0}
+.mnav-list li{border-bottom:1px solid #D8CFC2}
+.mnav-link{display:flex;align-items:center;width:100%;min-height:56px;padding:0;border:0;background:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;color:#25231F;text-align:left;text-decoration:none;cursor:pointer}
+.mnav .btn{width:100%;margin-top:28px}
+
+.hero{padding:64px 0 120px}
+.hero-grid{display:grid;grid-template-columns:45fr 55fr;gap:80px;align-items:center}
+.hero-text{max-width:560px}
+.hero .lead{margin-top:32px;max-width:440px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px;margin-top:48px}
+.fade-1{animation:crFade 400ms ease both}
+.fade-2{animation:crUp 650ms ease 80ms both}
+.fade-3{animation:crFade 700ms ease 160ms both}
+@keyframes crFade{from{opacity:0}to{opacity:1}}
+@keyframes crUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes crOut{from{opacity:1}to{opacity:0}}
+
+.trust{padding:40px 0}
+.trust-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trust-item{display:flex;align-items:baseline;justify-content:center;gap:12px;padding:6px 24px;border-left:1px solid #C9B8A3;font-size:15px;font-weight:500;color:#25231F;text-align:center}
+.trust-item:first-child{border-left:0}
+.trust-num{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:500;line-height:1}
+
+.about-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+.about-img{grid-column:1 / span 5}
+.about-text{grid-column:7 / span 5}
+.about-text .h2{margin-bottom:32px}
+.about-text .body+.body{margin-top:20px}
+.about-text .tlink{margin-top:32px}
+.rule{border:0;border-top:1px solid #D8CFC2;margin:96px 0 64px}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.values .body{margin-top:16px;max-width:340px}
+
+.center-head{max-width:720px;margin:0 auto 80px;text-align:center}
+.center-head .lead{margin-top:24px}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 32px}
+.svc .h3{margin-top:28px}
+.svc .body{margin-top:12px}
+.svc .tlink{margin-top:12px}
+.sec-cta{display:flex;justify-content:center;margin-top:80px}
+
+.work-head{max-width:760px}
+.work-head .lead{margin-top:28px;max-width:620px}
+.compare{max-width:1080px;margin:80px auto 0}
+.cmp{position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#EAE3D8;touch-action:pan-y}
+.cmp-layer{position:absolute;inset:0}
+.cmp-tag{position:absolute;top:20px;padding:6px 10px;border-radius:2px;background:#F8F5EF;color:#5C4A3A;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;line-height:1.4;pointer-events:none}
+.cmp-line{position:absolute;top:0;bottom:0;width:1px;margin-left:-.5px;background:#F8F5EF;pointer-events:none}
+.cmp-knob{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;display:flex;align-items:center;justify-content:center;gap:2px;background:#F8F5EF;border:1px solid #5C4A3A;border-radius:2px;color:#5C4A3A}
+.cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.cmp:focus-within .cmp-knob{outline:2px solid #5C4A3A;outline-offset:3px}
+.cmp-cap{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-top:20px}
+.cmp-cap .serif{font-size:22px;font-style:italic;font-weight:500;color:#25231F}
+.caption{font-size:12px;line-height:1.6;color:#625C53;margin:0}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:120px}
+.gal-item{display:block;width:100%;padding:0;border:0;background:none;color:#25231F;font:inherit;text-align:left;cursor:pointer}
+.gal-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;padding-bottom:12px;border-bottom:1px solid #D8CFC2}
+.gal-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;line-height:1.2}
+.gal-row svg{color:#5C4A3A;transition:transform 200ms ease}
+.gal-item:hover .gal-row svg{transform:translateX(4px)}
+
+.proc-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end;margin-bottom:96px}
+.proc-head>div:first-child{grid-column:1 / span 7}
+.proc-head>p{grid-column:9 / span 4}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 32px;list-style:none;margin:0;padding:0}
+.step{border-top:1px solid #C9B8A3;padding-top:32px}
+.step-num{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;font-weight:500;line-height:1;color:#937A56}
+.step .h3{margin-top:32px}
+.step .body{margin-top:12px;max-width:300px}
+.proc-cta{margin-top:72px}
+
+.reviews{text-align:center}
+.reviews-in{max-width:640px;margin:0 auto}
+.rating{display:flex;align-items:baseline;justify-content:center;gap:16px;margin-top:56px}
+.rating-num{font-family:'Cormorant Garamond',Georgia,serif;font-size:120px;font-weight:500;line-height:.9;letter-spacing:-.02em}
+.rating-of{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-style:italic;color:#625C53}
+.reviews .body{margin-top:20px}
+.reviews .btn{margin-top:40px}
+
+.final{background:#5C4A3A;color:#F8F5EF;text-align:center;padding:160px 0}
+.final-in{max-width:680px;margin:0 auto}
+.final .eyebrow{color:#EAE3D8}
+.final .lead{color:#EAE3D8;margin-top:28px}
+.final .btn{margin-top:48px}
+.final-call{margin:24px 0 0;font-size:15px;color:#EAE3D8}
+.final-call a{color:#F8F5EF;text-underline-offset:5px}
+.final-call a:hover{color:#FFFFFF}
+
+.ftr{background:#25231F;color:#F8F5EF;padding:96px 0 0}
+.ftr-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:48px}
+.ftr .mark{color:#F8F5EF}
+.ftr-tag{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-style:italic;line-height:1.3;margin:32px 0 12px}
+.ftr-desc{font-size:14px;line-height:1.7;color:#C9B8A3;margin:0;max-width:300px}
+.ftr-h{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#C9B8A3;margin:0 0 20px}
+.ftr-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.flink{display:inline-flex;align-items:center;min-height:36px;padding:0;border:0;background:none;font-family:'Manrope',sans-serif;font-size:14px;color:#F8F5EF;text-decoration:none;cursor:pointer;text-align:left}
+.flink:hover{color:#C9B8A3;text-decoration:underline;text-underline-offset:5px}
+.ftr-addr{font-style:normal;font-size:14px;line-height:1.7;color:#C9B8A3;margin:0 0 8px}
+.ftr-bar{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:96px;padding:24px 0;border-top:1px solid #3D3A34;font-size:12px;color:#C9B8A3}
+.ftr-bar .flink{font-size:12px;color:#C9B8A3}
+.ftr-bar .flink:hover{color:#F8F5EF}
+.demo{margin:0;padding:0 0 32px;font-size:12px;line-height:1.6;color:#C9B8A3}
+
+.ov{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(37,35,31,.45);animation:crFade 200ms ease both}
+.ov.ov-out{animation:crOut 200ms ease both}
+.dlg{position:relative;width:100%;max-width:480px;padding:48px;background:#F8F5EF;border:1px solid #D8CFC2;border-radius:2px}
+.dlg-x{position:absolute;top:12px;right:12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;background:none;color:#25231F;cursor:pointer;border-radius:2px}
+.dlg-x:hover{color:#5C4A3A}
+.dlg-page{font-size:14px;font-weight:500;color:#625C53;margin:0 0 8px}
+.dlg-h{font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:500;line-height:1.05;letter-spacing:-.02em;color:#25231F;margin:0}
+.dlg .body{margin-top:16px}
+.dlg .btn{margin-top:32px}
+
+@media (max-width:1100px){
+.nav{display:none}
+.burger{display:inline-flex}
+}
+@media (max-width:1024px){
+.wrap{padding:0 32px}
+.sec{padding:80px 0}
+.hero{padding:48px 0 80px}
+.hero-grid{gap:48px}
+.about-img{grid-column:1 / span 6}
+.about-text{grid-column:7 / span 6}
+.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proc-head>div:first-child{grid-column:1 / span 8}
+.proc-head>p{grid-column:1 / span 8;margin-top:24px}
+.proc-head{margin-bottom:64px}
+.ftr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.final{padding:120px 0}
+.rule{margin:80px 0 48px}
+.gal{margin-top:96px}
+}
+@media (max-width:820px){
+.hero-grid{grid-template-columns:minmax(0,1fr)}
+.hero-text{max-width:620px}
+.about-img,.about-text{grid-column:1 / -1}
+.about-text{margin-top:48px}
+.values{grid-template-columns:minmax(0,1fr);gap:40px}
+.gal{gap:20px}
+.gal-name{font-size:22px}
+}
+@media (max-width:600px){
+.wrap{padding:0 20px}
+.sec{padding:64px 0}
+.hero{padding:40px 0 64px}
+.hdr-in{height:72px}
+.hdr-cta .btn{display:none}
+.mark-a{font-size:19px}
+.mark-b{font-size:11px}
+.trust{padding:28px 0}
+.trust-row{grid-template-columns:minmax(0,1fr)}
+.trust-item{justify-content:flex-start;text-align:left;padding:12px 0;border-left:0;border-top:1px solid #C9B8A3}
+.trust-item:first-child{border-top:0}
+.ctas .btn{flex:1 1 100%}
+.center-head{margin-bottom:56px}
+.svc-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+.cmp{aspect-ratio:4 / 3}
+.cmp-cap{flex-direction:column;gap:8px}
+.gal{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:72px}
+.steps{grid-template-columns:minmax(0,1fr);gap:40px}
+.step-num{font-size:52px}
+.step .h3{margin-top:20px}
+.rating-num{font-size:96px}
+.final{padding:96px 0}
+.final .btn{width:100%}
+.ftr{padding-top:72px}
+.ftr-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+.flink{min-height:44px}
+.ftr-bar{flex-direction:column;align-items:flex-start;gap:8px;margin-top:64px}
+.dlg{padding:28px}
+.dlg-h{font-size:40px}
+.dlg .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:1ms!important;animation-delay:0ms!important;transition-duration:1ms!important}
+}
+</style>
+</helmet>
+<div class="cr" id="top">
+
+<header class="hdr">
+<div class="wrap hdr-in">
+<a class="mark" href="#top" aria-label="Concept Refinishing, back to top"><span class="mark-a">CONCEPT</span><span class="mark-b">REFINISHING</span></a>
+<nav class="nav" aria-label="Primary">
+<a class="navlink" href="#top">Home</a>
+<button class="navlink" type="button" onClick="{{openAbout}}">About</button>
+<button class="navlink" type="button" onClick="{{openServices}}">Services</button>
+<button class="navlink" type="button" onClick="{{openWork}}">Our Work</button>
+<button class="navlink" type="button" onClick="{{openProcess}}">Our Process</button>
+<button class="navlink" type="button" onClick="{{openContact}}">Contact</button>
+</nav>
+<div class="hdr-cta">
+<button class="btn btn-primary" type="button" onClick="{{openEstimate}}">Request an Estimate</button>
+<button class="burger" type="button" ref="{{setBurger}}" onClick="{{toggleNav}}" aria-expanded="{{navExpanded}}" aria-controls="mnav" aria-label="{{burgerLabel}}">
+<sc-if value="{{navOpen}}" hint-placeholder-val="{{ false }}">
+<svg class="ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"></path></svg>
+</sc-if>
+<sc-if value="{{navClosed}}" hint-placeholder-val="{{ true }}">
+<svg class="ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
+</sc-if>
+</button>
+</div>
+</div>
+<sc-if value="{{navOpen}}" hint-placeholder-val="{{ false }}">
+<div class="mnav" id="mnav" onKeyDown="{{onNavKey}}">
+<nav class="wrap" aria-label="Mobile">
+<ul class="mnav-list">
+<li><a class="mnav-link" href="#top" onClick="{{closeNav}}">Home</a></li>
+<li><button class="mnav-link" type="button" onClick="{{openAbout}}">About</button></li>
+<li><button class="mnav-link" type="button" onClick="{{openServices}}">Services</button></li>
+<li><button class="mnav-link" type="button" onClick="{{openWork}}">Our Work</button></li>
+<li><button class="mnav-link" type="button" onClick="{{openProcess}}">Our Process</button></li>
+<li><button class="mnav-link" type="button" onClick="{{openContact}}">Contact</button></li>
+</ul>
+<button class="btn btn-primary" type="button" onClick="{{openEstimate}}">Request an Estimate</button>
+</nav>
+</div>
+</sc-if>
+</header>
+
+<main>
+
+<section class="hero bg-ivory" aria-labelledby="hero-h">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="eyebrow fade-1">Furniture Restoration · Miami, FL</p>
+<h1 class="h1 fade-2" id="hero-h"><span>Preserving the past.</span><em>Refining the future.</em></h1>
+<p class="lead">Expert furniture restoration, refinishing and reupholstery. Bringing renewed beauty to the pieces that matter most.</p>
+<div class="ctas">
+<button class="btn btn-primary" type="button" onClick="{{openEstimate}}">Request an Estimate</button>
+<button class="btn btn-secondary" type="button" onClick="{{openWork}}">Explore Our Work</button>
+</div>
+</div>
+<div class="fade-3">
+<img src="./assets/f6db320ccbbdab3ac9567e82045f9f19.webp" alt="Restored walnut sideboard with brass handles in a sunlit neutral room" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" fetchpriority="high">
+</div>
+</div>
+</section>
+
+<section class="trust bg-linen" aria-label="Reputation">
+<div class="wrap">
+<ul class="trust-row" style="list-style: none; margin: 0; padding: 0">
+<li class="trust-item"><span class="trust-num">5.0</span><span>Customer Rating</span></li>
+<li class="trust-item"><span>Antique &amp; Vintage Furniture</span></li>
+<li class="trust-item"><span>Local Miami Craftsmanship</span></li>
+</ul>
+</div>
+</section>
+
+<section class="sec bg-ivory" aria-labelledby="about-h">
+<div class="wrap">
+<div class="about-grid">
+<div class="about-img">
+<img src="./assets/828e7efe265b2888fac927beada9912d.webp" alt="Hands polishing the carved arm of an antique wooden armchair" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy">
+</div>
+<div class="about-text">
+<p class="eyebrow">The Art of Restoration</p>
+<h2 class="h2" id="about-h">Some things are worth keeping.</h2>
+<p class="body">Every piece of furniture has a story. Some carry generations of memories, while others reflect a timeless sense of style.</p>
+<p class="body">At Concept Refinishing, we believe beautiful furniture deserves a second chapter. Through thoughtful restoration, refinishing and repair, we help preserve the character and craftsmanship that make each piece unique.</p>
+<button class="tlink" type="button" onClick="{{openAbout}}">Discover Our Story<svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+</div>
+</div>
+<hr class="rule">
+<div class="values">
+<div>
+<h3 class="h3">Respect for the Original</h3>
+<p class="body">Preserving the details, materials and character that make each piece unique.</p>
+</div>
+<div>
+<h3 class="h3">Thoughtful Craftsmanship</h3>
+<p class="body">Careful attention to every detail, with a focus on renewing beauty and functionality.</p>
+</div>
+<div>
+<h3 class="h3">A Personal Approach</h3>
+<p class="body">Understanding what matters to you and what makes your furniture worth preserving.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec bg-linen" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="center-head">
+<p class="eyebrow">Our Expertise</p>
+<h2 class="h2" id="svc-h">Crafted with care. Restored with purpose.</h2>
+<p class="lead">From treasured antiques to everyday favorites, our furniture services are designed to bring new life to the pieces you love.</p>
+</div>
+<div class="svc-grid">
+<article class="svc hoverable">
+<div class="imgwrap"><img src="./assets/210774e0e0ad58e1f8b26056d44c91d5.webp" alt="Antique serpentine chest of drawers with carved apron and brass handles" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<h3 class="h3">Antique Restoration</h3>
+<p class="body">Preserving the beauty, character and details of treasured antique furniture.</p>
+<button class="tlink" type="button" onClick="{{openServices}}">Learn More<span class="sr"> about Antique Restoration</span><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+</article>
+<article class="svc hoverable">
+<div class="imgwrap"><img src="./assets/40184caf6a5ceca0807cb30f72b30a38.webp" alt="Refinished walnut dining table with matching chairs" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<h3 class="h3">Furniture Refinishing</h3>
+<p class="body">Renewing worn surfaces and bringing out the natural beauty of wood.</p>
+<button class="tlink" type="button" onClick="{{openServices}}">Learn More<span class="sr"> about Furniture Refinishing</span><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+</article>
+<article class="svc hoverable">
+<div class="imgwrap"><img src="./assets/0a13b2feeb599eb7d98f0d1fe75ecce0.webp" alt="Gluing and clamping a loose joint on an antique cane chair" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<h3 class="h3">Furniture Repair</h3>
+<p class="body">Thoughtful repairs that restore functionality while respecting the original design.</p>
+<button class="tlink" type="button" onClick="{{openServices}}">Learn More<span class="sr"> about Furniture Repair</span><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+</article>
+<article class="svc hoverable">
+<div class="imgwrap"><img src="./assets/84d095143b356c8a188b30009faf9e67.webp" alt="Wooden armchair reupholstered in natural linen" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<h3 class="h3">Reupholstery</h3>
+<p class="body">Refreshing upholstered furniture with renewed comfort and a refined appearance.</p>
+<button class="tlink" type="button" onClick="{{openServices}}">Learn More<span class="sr"> about Reupholstery</span><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+</article>
+</div>
+<div class="sec-cta"><button class="btn btn-secondary" type="button" onClick="{{openServices}}">Explore All Services</button></div>
+</div>
+</section>
+
+<section class="sec bg-ivory" aria-labelledby="work-h">
+<div class="wrap">
+<div class="work-head">
+<p class="eyebrow">Selected Work &amp; Transformations</p>
+<h2 class="h2" id="work-h">A second life, beautifully revealed.</h2>
+<p class="lead">Restoration is about more than changing how a piece looks. It's about revealing the beauty beneath years of wear while preserving the qualities that make it special.</p>
+</div>
+<figure class="compare" style="margin-left: auto; margin-right: auto; margin-bottom: 0">
+<div class="cmp">
+<div class="cmp-layer"><img src="./assets/2fc8a1796bc229925625bec848e6e188.webp" alt="After: the same sideboard refinished, with an even, rich walnut finish" draggable="false" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="cmp-layer" style="clip-path: inset(0 {{posRight}}% 0 0)"><img src="./assets/5b242c9b73af6c9e18fac01bad599f1b.webp" alt="Before: a worn, scratched walnut sideboard" draggable="false" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<span class="cmp-tag" style="left: 20px">Before</span>
+<span class="cmp-tag" style="right: 20px">After</span>
+<div class="cmp-line" style="left: {{pos}}%"><div class="cmp-knob"><svg class="ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 6l-4 4 4 4M12 6l4 4-4 4"></path></svg></div></div>
+<input class="cmp-range" type="range" min="0" max="100" step="1" value="{{pos}}" onChange="{{onSlide}}" aria-label="Before and after comparison. Use arrow keys to reveal more of either image." aria-valuetext="{{posText}}">
+</div>
+<figcaption class="cmp-cap">
+<span class="serif">Discover the difference thoughtful restoration can make.</span>
+<span class="caption">Illustrative imagery for website concept demonstration.</span>
+</figcaption>
+</figure>
+<div class="gal">
+<button class="gal-item hoverable" type="button" onClick="{{openWork}}">
+<div class="imgwrap"><img src="./assets/4860d1b3d9815ef7606b5b88a30c181e.webp" alt="Antique chest of drawers with ball and claw feet" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<span class="gal-row"><span class="gal-name">Antique Furniture</span><svg class="ico" width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></span>
+</button>
+<button class="gal-item hoverable" type="button" onClick="{{openWork}}">
+<div class="imgwrap"><img src="./assets/2953761daa30fbb643151cfb7e18c9fc.webp" alt="Walnut dining table and chairs in warm daylight" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<span class="gal-row"><span class="gal-name">Wood Furniture</span><svg class="ico" width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></span>
+</button>
+<button class="gal-item hoverable" type="button" onClick="{{openWork}}">
+<div class="imgwrap"><img src="./assets/619a0656af01789990451ecf75773d73.webp" alt="Antique settee upholstered in olive velvet" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E2D9CC" loading="lazy"></div>
+<span class="gal-row"><span class="gal-name">Upholstered Furniture</span><svg class="ico" width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></span>
+</button>
+</div>
+<div class="sec-cta"><button class="btn btn-secondary" type="button" onClick="{{openWork}}">Explore Our Portfolio</button></div>
+</div>
+</section>
+
+<section class="sec bg-linen" aria-labelledby="proc-h">
+<div class="wrap">
+<div class="proc-head">
+<div>
+<p class="eyebrow">How It Works</p>
+<h2 class="h2" id="proc-h">From the first conversation to the finishing touch.</h2>
+</div>
+<p class="lead">A clear and personal approach to giving your furniture a new chapter.</p>
+</div>
+<ol class="steps">
+<li class="step"><span class="step-num" aria-hidden="true">01</span><h3 class="h3">Share Your Piece</h3><p class="body">Tell us about your furniture and share photos of its current condition.</p></li>
+<li class="step"><span class="step-num" aria-hidden="true">02</span><h3 class="h3">Discuss the Possibilities</h3><p class="body">We'll review your request and discuss the restoration options.</p></li>
+<li class="step"><span class="step-num" aria-hidden="true">03</span><h3 class="h3">The Restoration</h3><p class="body">Your furniture receives the attention and care its restoration requires.</p></li>
+<li class="step"><span class="step-num" aria-hidden="true">04</span><h3 class="h3">Enjoy It Again</h3><p class="body">Rediscover the beauty and character of a piece worth keeping.</p></li>
+</ol>
+<div class="proc-cta"><button class="tlink" type="button" onClick="{{openProcess}}">Learn About Our Process<svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button></div>
+</div>
+</section>
+
+<section class="sec bg-ivory reviews" aria-labelledby="rev-h">
+<div class="wrap">
+<div class="reviews-in">
+<p class="eyebrow">Words From Our Clients</p>
+<h2 class="h2" id="rev-h">Trust is earned, piece by piece.</h2>
+<p class="rating"><span class="rating-num">5.0</span><span class="rating-of">out of 5</span></p>
+<p class="body">Customer reviews on Birdeye</p>
+<a class="btn btn-secondary" href="https://reviews.birdeye.com/concept-refinishing-166567476135303" target="_blank" rel="noopener noreferrer">Read Customer Reviews<span class="sr"> (opens in a new tab)</span></a>
+</div>
+</div>
+</section>
+
+<section class="final on-dark" aria-labelledby="final-h">
+<div class="wrap">
+<div class="final-in">
+<p class="eyebrow">Let's Restore Something Beautiful</p>
+<h2 class="h2" id="final-h">Your furniture has another chapter.</h2>
+<p class="lead">Tell us about the piece you'd like to restore. We'd love to hear its story.</p>
+<button class="btn btn-ivory" type="button" onClick="{{openContact}}">Request an Estimate</button>
+<p class="final-call">or call <a href="tel:+13057789436">(305) 778-9436</a></p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="ftr on-dark">
+<div class="wrap">
+<div class="ftr-grid">
+<div>
+<a class="mark" href="#top" aria-label="Concept Refinishing, back to top"><span class="mark-a">CONCEPT</span><span class="mark-b">REFINISHING</span></a>
+<p class="ftr-tag">Preserving the past. Refining the future.</p>
+<p class="ftr-desc">Furniture restoration, refinishing and reupholstery in Miami, Florida.</p>
+</div>
+<nav aria-labelledby="f-explore">
+<p class="ftr-h" id="f-explore">Explore</p>
+<ul class="ftr-list">
+<li><a class="flink" href="#top">Home</a></li>
+<li><button class="flink" type="button" onClick="{{openAbout}}">About Us</button></li>
+<li><button class="flink" type="button" onClick="{{openServices}}">Services</button></li>
+<li><button class="flink" type="button" onClick="{{openWork}}">Our Work</button></li>
+<li><button class="flink" type="button" onClick="{{openProcess}}">Our Process</button></li>
+<li><button class="flink" type="button" onClick="{{openContact}}">Contact</button></li>
+</ul>
+</nav>
+<nav aria-labelledby="f-services">
+<p class="ftr-h" id="f-services">Services</p>
+<ul class="ftr-list">
+<li><button class="flink" type="button" onClick="{{openServices}}">Antique Restoration</button></li>
+<li><button class="flink" type="button" onClick="{{openServices}}">Furniture Refinishing</button></li>
+<li><button class="flink" type="button" onClick="{{openServices}}">Furniture Repair</button></li>
+<li><button class="flink" type="button" onClick="{{openServices}}">Reupholstery</button></li>
+</ul>
+</nav>
+<div>
+<p class="ftr-h">Contact</p>
+<address class="ftr-addr">4560 SW 71st Ave<br>Miami, FL 33155</address>
+<ul class="ftr-list">
+<li><a class="flink" href="tel:+13057789436">(305) 778-9436</a></li>
+<li><a class="flink" href="https://www.google.com/maps/search/?api=1&amp;query=4560+SW+71st+Ave%2C+Miami%2C+FL+33155" target="_blank" rel="noopener noreferrer">Get Directions<span class="sr"> (opens in a new tab)</span></a></li>
+<li><button class="flink" type="button" onClick="{{openEstimate}}">Request an Estimate</button></li>
+</ul>
+</div>
+</div>
+<div class="ftr-bar">
+<span>© Concept Refinishing. All rights reserved.</span>
+<button class="flink" type="button" onClick="{{openPrivacy}}">Privacy Policy</button>
+</div>
+<p class="demo">Unofficial website design concept. Created for demonstration purposes only. Not an official Concept Refinishing website.</p>
+</div>
+</footer>
+
+<sc-if value="{{modalOpen}}" hint-placeholder-val="{{ false }}">
+<div class="ov {{ovClass}}" onClick="{{onOverlay}}" onKeyDown="{{onKey}}">
+<div class="dlg" role="dialog" aria-modal="true" aria-labelledby="cs-title" aria-describedby="cs-desc" ref="{{setModal}}">
+<button class="dlg-x" type="button" data-close="true" onClick="{{close}}" aria-label="Close"><svg class="ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"></path></svg></button>
+<p class="eyebrow" style="margin-bottom: 20px">Concept Refinishing</p>
+<p class="dlg-page">{{modalPage}}</p>
+<h2 class="dlg-h" id="cs-title">Coming soon.</h2>
+<p class="body" id="cs-desc">This page is not yet available in this website preview.</p>
+<button class="btn btn-primary" type="button" onClick="{{close}}">Back to Home</button>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8000}}'>
+class Component extends DCLogic {
+  state = { modal: null, closing: false, navOpen: false, pos: 50 };
+  modalEl = null;
+  burgerEl = null;
+  trigger = null;
+  closeTimer = null;
+
+  lock(on) {
+    var v = on ? 'hidden' : '';
+    document.documentElement.style.overflow = v;
+    document.body.style.overflow = v;
+  }
+
+  openPage(page, e) {
+    var t = this.state.navOpen ? this.burgerEl : (e && e.currentTarget);
+    this.trigger = t || null;
+    if (this.closeTimer) { clearTimeout(this.closeTimer); this.closeTimer = null; }
+    this.lock(true);
+    this.setState({ navOpen: false, modal: page, closing: false });
+  }
+
+  closeModal() {
+    if (!this.state.modal || this.state.closing) return;
+    this.setState({ closing: true });
+    var self = this;
+    this.closeTimer = setTimeout(function () {
+      self.closeTimer = null;
+      self.setState({ modal: null, closing: false });
+      self.lock(false);
+      var t = self.trigger;
+      if (t && t.isConnected && t.focus) t.focus({ preventScroll: true });
+    }, 200);
+  }
+
+  componentDidUpdate(prevProps, prevState) {
+    if (this.state.modal && !prevState.modal && this.modalEl) {
+      var b = this.modalEl.querySelector('[data-close]');
+      if (b) b.focus({ preventScroll: true });
+    }
+  }
+
+  componentWillUnmount() {
+    if (this.closeTimer) clearTimeout(this.closeTimer);
+    this.lock(false);
+  }
+
+  trapKeys(e) {
+    if (e.key === 'Escape') { e.preventDefault(); this.closeModal(); return; }
+    if (e.key !== 'Tab' || !this.modalEl) return;
+    var f = Array.prototype.slice.call(this.modalEl.querySelectorAll('button, a[href]'));
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1], a = document.activeElement;
+    if (e.shiftKey && (a === first || !this.modalEl.contains(a))) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && (a === last || !this.modalEl.contains(a))) { e.preventDefault(); first.focus(); }
+  }
+
+  renderVals() {
+    var s = this.state;
+    var self = this;
+    var o = function (p) { return function (e) { self.openPage(p, e); }; };
+    return {
+      openAbout: o('About'),
+      openServices: o('Services'),
+      openWork: o('Our Work'),
+      openProcess: o('Our Process'),
+      openContact: o('Contact / Request an Estimate'),
+      openEstimate: o('Contact / Request an Estimate'),
+      openPrivacy: o('Privacy Policy'),
+      modalOpen: !!s.modal,
+      modalPage: s.modal || '',
+      ovClass: s.closing ? 'ov-out' : '',
+      close: function () { self.closeModal(); },
+      onOverlay: function (e) { if (e.target === e.currentTarget) self.closeModal(); },
+      onKey: function (e) { self.trapKeys(e); },
+      setModal: function (el) { self.modalEl = el; },
+      setBurger: function (el) { self.burgerEl = el; },
+      navOpen: s.navOpen,
+      navClosed: !s.navOpen,
+      navExpanded: s.navOpen ? 'true' : 'false',
+      burgerLabel: s.navOpen ? 'Close menu' : 'Open menu',
+      toggleNav: function () { self.setState({ navOpen: !self.state.navOpen }); },
+      closeNav: function () { self.setState({ navOpen: false }); },
+      onNavKey: function (e) {
+        if (e.key === 'Escape') {
+          self.setState({ navOpen: false });
+          if (self.burgerEl) self.burgerEl.focus();
+        }
+      },
+      pos: s.pos,
+      posRight: 100 - s.pos,
+      posText: s.pos + ' percent before, ' + (100 - s.pos) + ' percent after',
+      onSlide: function (e) { self.setState({ pos: Number(e.target.value) }); }
+    };
+  }
+}
+</script>
+</body>
+</html>
